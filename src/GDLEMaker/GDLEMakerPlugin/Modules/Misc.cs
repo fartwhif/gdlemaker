@@ -30,6 +30,7 @@ namespace GDLEMakerPlugin.Modules
         public override void ShutDown()
         {
             btnDebuggerAttach.Hit -= BtnDebuggerAttach_Hit;
+			btnSaveState.Hit -= BtnSaveState_Hit;
         }
 
         private void BtnDebuggerAttach_Hit(object sender, EventArgs e)
