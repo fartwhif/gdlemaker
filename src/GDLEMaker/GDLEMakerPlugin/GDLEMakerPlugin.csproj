@@ -74,7 +74,7 @@
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>
-    <PostBuildEvent>copy /Y "C:\projects\GDLEMaker\GDLEMaker\bin\GDLEMakerPlugin.dll" "C:\Games\GDLEMaker\GDLEMakerPlugin.dll"
-copy /Y "C:\projects\GDLEMaker\GDLEMaker\bin\GDLEMakerPlugin.pdb" "C:\Games\GDLEMaker\GDLEMakerPlugin.pdb"</PostBuildEvent>
+    <PostBuildEvent>copy /Y "$(TargetDir)*.dll" "C:\Games\GDLEMaker\"
+copy /Y "$(TargetDir)*.pdb" "C:\Games\GDLEMaker\"</PostBuildEvent>
   </PropertyGroup>
 </Project>
