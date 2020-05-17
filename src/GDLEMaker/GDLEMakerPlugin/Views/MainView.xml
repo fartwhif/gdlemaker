@@ -1,0 +1,89 @@
+<?xml version="1.0"?>
+<view icon="28512" title="GDLEMaker" width="454" height="500">
+		<control progid="DecalControls.FixedLayout" clipped="">
+			<control progid="DecalControls.Notebook" name="Notebook" left="0" top="0" width="959" height="529">
+			<page label="Weenies">
+				<control progid="DecalControls.FixedLayout" clipped="">
+					<control progid="DecalControls.FixedLayout" clipped="" left="288" top="8" width="152" height="240">
+						<control progid="DecalControls.StaticText" name="Label" left="8" top="40" width="72" height="16" text="ID or Name"/>
+						<control progid="DecalControls.Edit" name="txLWName" left="8" top="56" width="136" height="24" imageportalsrc="4726" text=""/>
+						<control progid="DecalControls.StaticText" name="Label" left="8" top="80" width="128" height="16" text="Palette Template"/>
+						<control progid="DecalControls.Edit" name="txLWPtid" left="8" top="96" width="136" height="24" imageportalsrc="4726" text=""/>
+						<control progid="DecalControls.StaticText" name="Label" left="8" top="120" width="72" height="16" text="Shade"/>
+						<control progid="DecalControls.Edit" name="txLWShade" left="8" top="136" width="136" height="24" imageportalsrc="4726" text=""/>
+						<control progid="DecalControls.Checkbox" name="cbLWFresh" left="8" top="168" width="56" height="24" text="Fresh"/>
+						<control progid="DecalControls.PushButton" name="btnLWINV" left="112" top="208" width="30" height="24" text="INV"/>
+						<control progid="DecalControls.PushButton" name="btnLWENV" left="112" top="168" width="30" height="24" text="ENV"/>
+						<control progid="DecalControls.Edit" name="txLWCount" left="64" top="208" width="40" height="24" imageportalsrc="4726" text=""/>
+						<control progid="DecalControls.StaticText" name="Label" left="32" top="216" width="32" height="16" text="Count"/>
+						<control progid="DecalControls.StaticText" name="Label" left="8" top="8" width="136" height="16" justify="Center" text="Spawn"/>
+					</control>
+
+				</control>
+
+			</page>
+			<page label="Mobility">
+				<control progid="DecalControls.FixedLayout" clipped="">
+					<control progid="DecalControls.FixedLayout" clipped="" left="16" top="16" width="104" height="80">
+						<control progid="DecalControls.PushButton" name="btnAttackableOff" left="8" top="24" width="48" height="48" text="OFF"/>
+						<control progid="DecalControls.PushButton" name="btnAttackableOn" left="72" top="40" width="24" height="24" text="ON"/>
+						<control progid="DecalControls.StaticText" name="Label" left="16" top="8" width="56" height="16" justify="Center" text="Attackable"/>
+					</control>
+
+				</control>
+
+			</page>
+			<page label="Ph. Flags">
+				<control progid="DecalControls.FixedLayout" clipped="">
+					<control progid="DecalControls.FixedLayout" clipped="" left="8" top="8" width="272" height="432">
+						<control progid="DecalControls.Checkbox" name="btnPSSTATIC" left="8" top="24" width="240" height="16" text="STATIC"/>
+						<control progid="DecalControls.Checkbox" name="btnPSUNUSED1" left="8" top="40" width="240" height="16" text="UNUSED1"/>
+						<control progid="DecalControls.Checkbox" name="btnPSETHEREAL" left="8" top="56" width="240" height="16" text="ETHEREAL"/>
+						<control progid="DecalControls.Checkbox" name="btnPSREPORT_COLLISIONS" left="8" top="72" width="240" height="16" text="REPORT_COLLISIONS"/>
+						<control progid="DecalControls.Checkbox" name="btnPSIGNORE_COLLISIONS" left="8" top="88" width="240" height="16" text="IGNORE_COLLISIONS"/>
+						<control progid="DecalControls.Checkbox" name="btnPSNODRAW" left="8" top="104" width="240" height="16" text="NODRAW"/>
+						<control progid="DecalControls.Checkbox" name="btnPSMISSILE" left="8" top="120" width="240" height="16" text="MISSILE"/>
+						<control progid="DecalControls.Checkbox" name="btnPSPUSHABLE" left="8" top="136" width="240" height="16" text="PUSHABLE"/>
+						<control progid="DecalControls.Checkbox" name="btnPSALIGNPATH" left="8" top="152" width="240" height="16" text="ALIGNPATH"/>
+						<control progid="DecalControls.Checkbox" name="btnPSPATHCLIPPED" left="8" top="168" width="240" height="16" text="PATHCLIPPED"/>
+						<control progid="DecalControls.Checkbox" name="btnPSGRAVITY" left="8" top="184" width="240" height="16" text="GRAVITY"/>
+						<control progid="DecalControls.Checkbox" name="btnPSLIGHTING_ON" left="8" top="200" width="240" height="16" text="LIGHTING_ON"/>
+						<control progid="DecalControls.Checkbox" name="btnPSPARTICLE_EMITTER" left="8" top="216" width="240" height="16" text="PARTICLE_EMITTER"/>
+						<control progid="DecalControls.Checkbox" name="btnPSUNNUSED2" left="8" top="232" width="240" height="16" text="UNNUSED2"/>
+						<control progid="DecalControls.Checkbox" name="btnPSHIDDEN" left="8" top="248" width="240" height="16" text="HIDDEN"/>
+						<control progid="DecalControls.Checkbox" name="btnPSSCRIPTED_COLLISION" left="8" top="264" width="240" height="16" text="SCRIPTED_COLLISION"/>
+						<control progid="DecalControls.Checkbox" name="btnPSHAS_PHYSICS_BSP" left="8" top="280" width="240" height="16" text="HAS_PHYSICS_BSP"/>
+						<control progid="DecalControls.Checkbox" name="btnPSINELASTIC" left="8" top="296" width="240" height="16" text="INELASTIC"/>
+						<control progid="DecalControls.Checkbox" name="btnPSHAS_DEFAULT_ANIM" left="8" top="312" width="240" height="16" text="HAS_DEFAULT_ANIM"/>
+						<control progid="DecalControls.Checkbox" name="btnPSHAS_DEFAULT_SCRIPT" left="8" top="328" width="240" height="16" text="HAS_DEFAULT_SCRIPT"/>
+						<control progid="DecalControls.Checkbox" name="btnPSCLOAKED" left="8" top="344" width="240" height="16" text="CLOAKED"/>
+						<control progid="DecalControls.Checkbox" name="btnPSREPORT_COLLISIONS_AS_ENVIRONMENT" left="8" top="360" width="248" height="16" text="REPORT_COLLISIONS_AS_ENVIRONMENT"/>
+						<control progid="DecalControls.Checkbox" name="btnPSEDGE_SLIDE" left="8" top="376" width="120" height="16" text="EDGE_SLIDE"/>
+						<control progid="DecalControls.Checkbox" name="btnPSSLEDDING" left="8" top="392" width="120" height="16" text="SLEDDING"/>
+						<control progid="DecalControls.Checkbox" name="btnPSFROZEN" left="8" top="408" width="120" height="16" text="FROZEN"/>
+					</control>
+
+					<control progid="DecalControls.PushButton" name="btnPSZero" left="400" top="112" width="40" height="16" text="ZERO"/>
+					<control progid="DecalControls.PushButton" name="btnPSSet" left="352" top="112" width="40" height="16" text="SET"/>
+					<control progid="DecalControls.StaticText" name="Label" left="304" top="64" width="120" height="16" text="Base 16"/>
+					<control progid="DecalControls.Edit" name="txPSValueB16" left="304" top="80" width="136" height="24" imageportalsrc="4726" fontface="Courier New" fontsize="15.75" fontstyle="" text=""/>
+					<control progid="DecalControls.StaticText" name="Label" left="88" top="8" width="256" height="16" justify="Center" text="Physics Flags"/>
+					<control progid="DecalControls.StaticText" name="Label" left="285" top="83" width="16" height="16" justify="Right" text="0x"/>
+					<control progid="DecalControls.Edit" name="txPSValueB10" left="304" top="40" width="136" height="24" imageportalsrc="4726" fontface="Courier New" fontsize="15.75" fontstyle="" text=""/>
+					<control progid="DecalControls.StaticText" name="Label" left="304" top="24" width="120" height="16" text="Base 10"/>
+					<control progid="DecalControls.PushButton" name="btnPSAppraise" left="384" top="8" width="56" height="24" text="Appraise"/>
+				</control>
+
+			</page>
+			<page label="Settings">
+				<control progid="DecalControls.FixedLayout" clipped="">
+					<control progid="DecalControls.PushButton" name="btnDebuggerAttach" left="16" top="16" width="96" height="40" text="Attach Debugger"/>
+					<control progid="DecalControls.PushButton" name="btnSaveState" left="88" top="120" width="144" height="40" text="Save Settings"/>
+				</control>
+
+			</page>
+			</control>
+
+		</control>
+
+</view>
