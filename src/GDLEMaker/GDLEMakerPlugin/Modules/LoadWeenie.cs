@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Decal.Adapter.Wrappers;
+using System;
 using System.Linq;
 
 using VirindiViewService.Controls;
@@ -8,6 +9,7 @@ namespace GDLEMakerPlugin.Modules
     [Serializable]
     public class LoadWeenie : Module
     {
+        private HudButton btnLWSEL;
         private HudButton btnLWENV;
         private HudButton btnLWINV;
         private HudTextBox txLWName;
@@ -43,6 +45,7 @@ namespace GDLEMakerPlugin.Modules
         }
         public override void CreateView()
         {
+            btnLWSEL = (HudButton)Main.View["btnLWSEL"];
             btnLWENV = (HudButton)Main.View["btnLWENV"];
             btnLWINV = (HudButton)Main.View["btnLWINV"];
             txLWName = (HudTextBox)Main.View["txLWName"];
@@ -51,6 +54,7 @@ namespace GDLEMakerPlugin.Modules
             txLWCount = (HudTextBox)Main.View["txLWCount"];
             cbLWFresh = (HudCheckBox)Main.View["cbLWFresh"];
 
+            btnLWSEL.Hit += BtnLWSEL_Hit;
             btnLWENV.Hit += btnLoadEnv;
             btnLWINV.Hit += btnLoadInv;
             txLWName.Text = WeenieName1;
@@ -58,6 +62,15 @@ namespace GDLEMakerPlugin.Modules
             txLWShade.Text = WeenieShade1;
             txLWCount.Text = WeenieCount1.ToString();
         }
+
+        private void BtnLWSEL_Hit(object sender, EventArgs e)
+        {
+            AppraiseSelected(new Action<WorldObject>((wo) =>
+            {
+                txLWName.Text = wo.Name;
+            }));
+        }
+
         private void btnLoadInv(object sender, EventArgs e)
         {
             string cmd = (cbLWFresh.Checked) ? "spawnwcidinvfresh" : "spawnwcidinv";

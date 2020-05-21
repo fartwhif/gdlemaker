@@ -4,7 +4,7 @@
 			<control progid="DecalControls.Notebook" name="Notebook" left="0" top="0" width="959" height="529">
 			<page label="Weenies">
 				<control progid="DecalControls.FixedLayout" clipped="">
-					<control progid="DecalControls.FixedLayout" clipped="" left="288" top="8" width="152" height="240">
+					<control progid="DecalControls.FixedLayout" clipped="" left="8" top="8" width="192" height="240">
 						<control progid="DecalControls.StaticText" name="Label" left="8" top="40" width="72" height="16" text="ID or Name"/>
 						<control progid="DecalControls.Edit" name="txLWName" left="8" top="56" width="136" height="24" imageportalsrc="4726" text=""/>
 						<control progid="DecalControls.StaticText" name="Label" left="8" top="80" width="128" height="16" text="Palette Template"/>
@@ -16,7 +16,8 @@
 						<control progid="DecalControls.PushButton" name="btnLWENV" left="112" top="168" width="30" height="24" text="ENV"/>
 						<control progid="DecalControls.Edit" name="txLWCount" left="64" top="208" width="40" height="24" imageportalsrc="4726" text=""/>
 						<control progid="DecalControls.StaticText" name="Label" left="32" top="216" width="32" height="16" text="Count"/>
-						<control progid="DecalControls.StaticText" name="Label" left="8" top="8" width="136" height="16" justify="Center" text="Spawn"/>
+						<control progid="DecalControls.StaticText" name="Label" left="32" top="16" width="136" height="16" justify="Center" text="Spawn"/>
+						<control progid="DecalControls.PushButton" name="btnLWSEL" left="152" top="56" width="30" height="24" text="SEL"/>
 					</control>
 
 				</control>
